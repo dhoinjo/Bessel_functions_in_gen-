@@ -1,4 +1,32 @@
-<pre><code>
+@@ -1,31 +1,3 @@
+# Bessel Functions Experiment (Gen~ Translation)
+
+A Max/MSP patch using Bessel functions for physical modeling synthesis, translated to Gen~ codebox.
+
+## About
+
+This is a Gen~ translation of a patch originally created by **Ben Johnson (Ersatz_Ben)**. The original patch used JavaScript to calculate Bessel functions for physical modeling; this version implements the same concept in Gen~ codebox.
+
+## Original
+
+Based on the patch from this video: [Bessel Functions Experiment - Ersatz_Ben](https://youtu.be/pYGNKY_SFyE)
+
+## Installation
+
+1. Copy the compressed patch below
+2. In Max, go to File > New From Clipboard
+
+## Credits
+
+Original patch and concept (c) 2024 Ben Johnson
+Adapted by Hannes d'Hoine
+
+## License
+
+This work is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), following the original work's license.
+
+
+## Compressed Patch<pre><code>
 ----------begin_max5_patcher----------
 10264.3oc680+baia72+98WAqmmoiSNaEr3MBboos4x4bWll25kbseudoiGJ
 IZadQlTUjxN95b8u8G7BeSRjRThxxl11ShrL3BPfO6hE6Br.3+9UNpe1qezW
