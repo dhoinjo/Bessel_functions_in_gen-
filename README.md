@@ -13,8 +13,8 @@ Based on the patch from this video: [Bessel Functions Experiment - Ersatz_Ben](h
 
 ## Installation
 
-1. Copy the compressed patch below
-2. In Max, go to File > New From Clipboard
+1. Copy the compressed patch textfile below. For some reason the "copy" icon doesn't work, just copy the text manually.
+2. In Max, paste it in a patcher.
 
 ## Credits
 
